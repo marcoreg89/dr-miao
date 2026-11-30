@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Informativa sulla Privacy — Dr. Miao</title>
+  <style>
+    :root {
+      --bg: #f5f7f9;
+      --card: #ffffff;
+      --text: #1c1c1e;
+      --muted: #636366;
+      --accent: #032134;
+      --accent-soft: rgba(3, 33, 52, 0.08);
+      --border: rgba(0, 0, 0, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0e11;
+        --card: #161a1f;
+        --text: #f2f2f7;
+        --muted: #aeaeb2;
+        --accent: #6cb4e8;
+        --accent-soft: rgba(108, 180, 232, 0.14);
+        --border: rgba(255, 255, 255, 0.1);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 24px;
+      padding: 28px 24px;
+      background: var(--card);
+      border-radius: 18px;
+      border: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 28px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .updated {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    section {
+      background: var(--card);
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 18px;
+      color: var(--accent);
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin-bottom: 12px;
+      font-size: 15px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px 20px;
+      font-size: 15px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge">Dr. Miao</span>
+      <h1>Informativa sulla Privacy</h1>
+      <p class="updated">Ultimo aggiornamento: 30 novembre 2026</p>
+    </header>
+
+    <section>
+      <h2>1. Introduzione e Titolare</h2>
+      <p>
+        La presente Informativa sulla Privacy descrive come l'applicazione iOS <strong>Dr. Miao</strong>
+        raccoglie, archivia e protegge i dati inseriti dagli utenti per la gestione del libretto sanitario
+        dei propri gatti.
+      </p>
+      <p>
+        Dr. Miao è sviluppata e gestita da <strong>Marco Regondi</strong>. Per qualsiasi domanda o richiesta
+        relativa ai tuoi dati personali puoi scrivere a
+        <a href="mailto:marco.reg89@gmail.com">marco.reg89@gmail.com</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Dati raccolti</h2>
+      <p>L'app tratta esclusivamente i dati strettamente necessari al proprio funzionamento:</p>
+      <ul>
+        <li>
+          <strong>Dati di autenticazione:</strong> indirizzo email e identificativo dell'account Google
+          (tramite Google Sign-In e Firebase Authentication) per consentire l'accesso protetto ai profili
+          familiari autorizzati.
+        </li>
+        <li>
+          <strong>Dati del libretto sanitario felino:</strong> schede anagrafiche dei gatti (nome, data di nascita,
+          razza, colore mantello, microchip, foto profilo), storico pesi, terapie farmacologiche, registrazioni
+          delle somministrazioni (con indicazione del profilo che ha somministrato e orario), visite veterinarie,
+          appuntamenti e recapiti del veterinario di fiducia.
+        </li>
+        <li>
+          <strong>Documenti e referti allegati:</strong> file PDF e immagini cliniche caricati volontariamente
+          dall'utente.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Finalità del trattamento e assenza di tracciamento</h2>
+      <p>
+        I dati sono utilizzati unicamente per offrire le funzionalità dell'app e mantenere sincronizzato il
+        libretto sanitario tra i dispositivi dei membri autorizzati.
+      </p>
+      <ul>
+        <li>Nessuna pubblicità o profilazione commerciale.</li>
+        <li>Nessuna vendita o cessione dei dati a terze parti.</li>
+        <li>Nessun SDK di analytics o tracciamento comportamentale di terze parti.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Archiviazione, sicurezza e servizi di terze parti</h2>
+      <p>
+        Per l'autenticazione e la sincronizzazione in tempo reale Dr. Miao si appoggia a
+        <strong>Google Firebase</strong> (Firebase Authentication e Cloud Firestore). I dati sono trasmessi
+        su connessioni cifrate (HTTPS/TLS) e protetti da regole di accesso ristrette agli account autorizzati.
+      </p>
+      <p>
+        Una copia cache dei dati e dei documenti consultati viene salvata localmente sul dispositivo iOS per
+        consentire l'uso rapido e offline, protetta dai meccanismi di cifratura di sistema di Apple.
+      </p>
+      <p>
+        Per maggiori dettagli sulle misure di sicurezza dell'infrastruttura cloud, consulta la
+        <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacy di Firebase</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Notifiche locali</h2>
+      <p>
+        Se abilitate dall'utente, le notifiche per gli orari delle terapie e i promemoria degli appuntamenti
+        vengono programmate ed elaborate esclusivamente in locale sul dispositivo tramite iOS
+        <em>UserNotifications</em>, senza inviare dati a server esterni di marketing.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Controllo, conservazione ed eliminazione dei dati</h2>
+      <p>
+        I dati restano conservati fino a quando l'utente decide di mantenerli o eliminarli. Direttamente
+        all'interno dell'app, nella sezione <strong>Impostazioni → Gestione dati</strong>, puoi in qualsiasi
+        momento:
+      </p>
+      <ul>
+        <li>
+          <strong>Disconnetti e azzera cache locale:</strong> scollega l'account e rimuove la cache salvata
+          su questo iPhone, mantenendo intatto il database condiviso su Firebase.
+        </li>
+        <li>
+          <strong>Elimina tutti i dati dal cloud:</strong> cancella in modo definitivo e irreversibile tutti
+          i gatti, le terapie, le somministrazioni, i pesi, le visite, gli appuntamenti e i referti PDF sia
+          da Cloud Firestore sia dalla cache locale.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Diritti dell'utente (GDPR)</h2>
+      <p>
+        In conformità al Regolamento UE 2016/679 (GDPR), hai diritto di accedere ai tuoi dati, rettificarli,
+        cancellarli o revocare il consenso in ogni momento. Puoi esercitare tali diritti direttamente dall'app
+        oppure scrivendo a <a href="mailto:marco.reg89@gmail.com">marco.reg89@gmail.com</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Modifiche alla presente informativa</h2>
+      <p>
+        La presente informativa può essere aggiornata periodicamente in caso di evoluzioni tecniche o
+        normative dell'app. La data di ultimo aggiornamento è sempre indicata in cima alla pagina.
+      </p>
+    </section>
+
+    <footer>
+      Dr. Miao &bull; <a href="terms.html">Termini di servizio</a>
+    </footer>
+  </main>
+</body>
+</html>

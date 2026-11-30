@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Termini di Servizio — Dr. Miao</title>
+  <style>
+    :root {
+      --bg: #f5f7f9;
+      --card: #ffffff;
+      --text: #1c1c1e;
+      --muted: #636366;
+      --accent: #032134;
+      --accent-soft: rgba(3, 33, 52, 0.08);
+      --border: rgba(0, 0, 0, 0.08);
+      --warning-bg: rgba(255, 149, 0, 0.1);
+      --warning-border: rgba(255, 149, 0, 0.35);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0e11;
+        --card: #161a1f;
+        --text: #f2f2f7;
+        --muted: #aeaeb2;
+        --accent: #6cb4e8;
+        --accent-soft: rgba(108, 180, 232, 0.14);
+        --border: rgba(255, 255, 255, 0.1);
+        --warning-bg: rgba(255, 159, 10, 0.14);
+        --warning-border: rgba(255, 159, 10, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 24px;
+      padding: 28px 24px;
+      background: var(--card);
+      border-radius: 18px;
+      border: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 28px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .updated {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    section {
+      background: var(--card);
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    .notice {
+      background: var(--warning-bg);
+      border: 1px solid var(--warning-border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 8px;
+      font-size: 14px;
+    }
+
+    h2 {
+      font-size: 18px;
+      color: var(--accent);
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin-bottom: 12px;
+      font-size: 15px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px 20px;
+      font-size: 15px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge">Dr. Miao</span>
+      <h1>Termini di Servizio</h1>
+      <p class="updated">Ultimo aggiornamento: 30 novembre 2026</p>
+    </header>
+
+    <section>
+      <h2>1. Accettazione dei termini</h2>
+      <p>
+        Utilizzando l'applicazione iOS <strong>Dr. Miao</strong>, accetti i presenti Termini di Servizio.
+        Se non concordi con una qualsiasi parte di questi termini, interrompi l'utilizzo dell'applicazione.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Natura dell'applicazione e avvertenza veterinaria</h2>
+      <p>
+        Dr. Miao è uno strumento organizzativo personale e familiare pensato per annotare schede anagrafiche,
+        pesi, terapie, visite, appuntamenti e referti PDF dei propri gatti.
+      </p>
+      <div class="notice">
+        <strong>Avvertenza importante:</strong> Dr. Miao non fornisce consulenza, diagnosi o prescrizioni
+        veterinarie e non sostituisce in alcun modo il parere di un medico veterinario qualificato. Per
+        qualunque dubbio su dosaggi, sintomi o emergenze, rivolgiti sempre al tuo veterinario di fiducia o
+        a un pronto soccorso veterinario H24.
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Accesso e responsabilità dell'utente</h2>
+      <ul>
+        <li>L'accesso avviene tramite Google Sign-In ed è riservato agli account autorizzati.</li>
+        <li>
+          L'utente è responsabile dell'esattezza delle informazioni inserite (farmaci, dosaggi, frequenze,
+          orari e documenti) e della custodia del proprio dispositivo.
+        </li>
+        <li>
+          Le modifiche e le eliminazioni effettuate sul database condiviso hanno effetto su tutti i dispositivi
+          sincronizzati del nucleo familiare.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Notifiche e promemoria</h2>
+      <p>
+        Le notifiche locali di Dr. Miao sono uno strumento di supporto e dipendono dalle impostazioni del
+        sistema operativo iOS (permessi concessi, modalità Non disturbare / Full Immersion, stato della batteria
+        o riavvio del dispositivo). Lo sviluppatore non garantisce la consegna puntuale di ogni notifica e
+        l'utente rimane responsabile della corretta somministrazione delle terapie.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Disponibilità del servizio e limitazione di responsabilità</h2>
+      <p>
+        L'applicazione viene fornita "così com'è" (<em>as is</em>), senza garanzie implicite o esplicite di
+        continuità del servizio o assenza di errori. Nei limiti massimi consentiti dalla legge applicabile, lo
+        sviluppatore non risponde di eventuali danni diretti o indiretti derivanti dall'uso o dall'impossibilità
+        di usare l'app, né da perdite di dati dovute a malfunzionamenti del dispositivo, interruzioni di rete
+        o azioni di eliminazione confermate dall'utente.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Proprietà intellettuale</h2>
+      <p>
+        Il codice, il design e l'interfaccia di Dr. Miao appartengono allo sviluppatore. I contenuti, le foto
+        e i referti caricati nell'app restano di esclusiva proprietà dell'utente.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Modifiche ai termini e contatti</h2>
+      <p>
+        I presenti termini possono essere aggiornati periodicamente. Per chiarimenti o segnalazioni puoi
+        contattare lo sviluppatore all'indirizzo
+        <a href="mailto:marco.reg89@gmail.com">marco.reg89@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      Dr. Miao &bull; <a href="privacy.html">Informativa sulla privacy</a>
+    </footer>
+  </main>
+</body>
+</html>
