@@ -4,10 +4,37 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Termini di Servizio — Dr. Miao</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Google+Sans+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
   <style>
+    /* Google Sans ospitato insieme alle pagine (licenza OFL, vedi fonts/OFL.txt): nessuna richiesta ai server di Google */
+    @font-face {
+      font-family: "Google Sans Text";
+      src: url("fonts/GoogleSansText-Regular.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Google Sans Text";
+      src: url("fonts/GoogleSansText-Medium.woff2") format("woff2");
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Google Sans Text";
+      src: url("fonts/GoogleSansText-Bold.woff2") format("woff2");
+      font-weight: 600 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Google Sans";
+      src: url("fonts/GoogleSans-Bold.woff2") format("woff2");
+      font-weight: 600 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
     :root {
       --bg: #f5f7f9;
       --card: #ffffff;
@@ -16,8 +43,6 @@
       --accent: #032134;
       --accent-soft: rgba(3, 33, 52, 0.08);
       --border: rgba(0, 0, 0, 0.08);
-      --warning-bg: rgba(255, 149, 0, 0.1);
-      --warning-border: rgba(255, 149, 0, 0.35);
     }
 
     @media (prefers-color-scheme: dark) {
@@ -29,8 +54,6 @@
         --accent: #6cb4e8;
         --accent-soft: rgba(108, 180, 232, 0.14);
         --border: rgba(255, 255, 255, 0.1);
-        --warning-bg: rgba(255, 159, 10, 0.14);
-        --warning-border: rgba(255, 159, 10, 0.35);
       }
     }
 
@@ -76,7 +99,7 @@
     }
 
     h1 {
-      font-family: "Google Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: "Google Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       font-size: 28px;
       line-height: 1.25;
       letter-spacing: -0.02em;
@@ -96,17 +119,8 @@
       margin-bottom: 16px;
     }
 
-    .notice {
-      background: var(--warning-bg);
-      border: 1px solid var(--warning-border);
-      border-radius: 12px;
-      padding: 14px 16px;
-      margin-top: 8px;
-      font-size: 14px;
-    }
-
     h2 {
-      font-family: "Google Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: "Google Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       font-size: 18px;
       color: var(--accent);
       margin-bottom: 10px;
@@ -147,91 +161,118 @@
       font-size: 13px;
       color: var(--muted);
     }
+      .lang {
+      float: right;
+      font-size: 13px;
+      font-weight: 500;
+    }
   </style>
 </head>
 <body>
   <main>
     <header>
+      <a class="lang" href="terms-en.html" hreflang="en" lang="en">English</a>
       <span class="badge">Dr. Miao</span>
       <h1>Termini di Servizio</h1>
-      <p class="updated">Ultimo aggiornamento: 30 novembre 2026</p>
+      <p class="updated">Ultimo aggiornamento: 14 dicembre 2026</p>
     </header>
-
     <section>
-      <h2>1. Accettazione dei termini</h2>
+      <h2>1. Accettazione</h2>
       <p>
-        Utilizzando l'applicazione iOS <strong>Dr. Miao</strong>, accetti i presenti Termini di Servizio.
-        Se non concordi con una qualsiasi parte di questi termini, interrompi l'utilizzo dell'applicazione.
+        Usando l'app iOS <strong>Dr. Miao</strong> accetti i presenti Termini di servizio. Se non li accetti,
+        non usare l'app. Valgono insieme al Contratto di licenza standard per le app di Apple
+        (<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User License Agreement</a>).
       </p>
     </section>
-
     <section>
-      <h2>2. Natura dell'applicazione e avvertenza veterinaria</h2>
+      <h2>2. Cos'è Dr. Miao e avvertenza veterinaria</h2>
       <p>
-        Dr. Miao è uno strumento organizzativo personale e familiare pensato per annotare schede anagrafiche,
-        pesi, terapie, visite, appuntamenti e referti PDF dei propri gatti.
+        Dr. Miao è uno strumento gratuito per organizzare il libretto sanitario dei propri gatti: schede, pesi, terapie,
+        visite, appuntamenti e referti, anche condivisi con altre persone.
       </p>
-      <div class="notice">
-        <strong>Avvertenza importante:</strong> Dr. Miao non fornisce consulenza, diagnosi o prescrizioni
-        veterinarie e non sostituisce in alcun modo il parere di un medico veterinario qualificato. Per
-        qualunque dubbio su dosaggi, sintomi o emergenze, rivolgiti sempre al tuo veterinario di fiducia o
-        a un pronto soccorso veterinario H24.
-      </div>
+      <p>
+        <strong>Avvertenza importante:</strong> Dr. Miao non fornisce consulenza, diagnosi o prescrizioni veterinarie e
+        non sostituisce il parere di un medico veterinario. Per dubbi su dosaggi, sintomi o emergenze rivolgiti sempre al
+        tuo veterinario o a un pronto soccorso veterinario.
+      </p>
     </section>
-
     <section>
-      <h2>3. Accesso e responsabilità dell'utente</h2>
+      <h2>3. Account</h2>
+      <p>
+        Per usare l'app accedi con un account Google o Apple. Devi avere almeno 14 anni, oppure il consenso di un genitore.
+        Sei responsabile di chi ha accesso al tuo dispositivo e del tuo account.
+      </p>
+      <p>
+        Puoi eliminare l'account in qualsiasi momento da <strong>Impostazioni &rsaquo; Account &rsaquo; Elimina account</strong>.
+        Le conseguenze sui libretti sono descritte nell'Informativa sulla privacy.
+      </p>
+    </section>
+    <section>
+      <h2>4. Libretti condivisi, ruoli e inviti</h2>
       <ul>
-        <li>L'accesso avviene tramite Google Sign-In ed è riservato agli account autorizzati.</li>
         <li>
-          L'utente è responsabile dell'esattezza delle informazioni inserite (farmaci, dosaggi, frequenze,
-          orari e documenti) e della custodia del proprio dispositivo.
+          Chi crea un libretto ne è il <strong>proprietario</strong>: decide chi entra, con quale ruolo, e può rimuovere
+          le persone o eliminare il libretto.
         </li>
         <li>
-          Le modifiche e le eliminazioni effettuate sul database condiviso hanno effetto su tutti i dispositivi
-          sincronizzati del nucleo familiare.
+          Gli inviti sono codici validi 7 giorni: condividili solo con persone di fiducia. Proprietari e familiari possono
+          invitare; i cat-sitter no.
+        </li>
+        <li>
+          Le modifiche e le eliminazioni fatte da un membro valgono per tutti. Nello storico resta indicato chi ha registrato
+          ogni somministrazione o pesata.
+        </li>
+        <li>
+          Inserisci dati di altre persone (per esempio il nome di un gestore o i recapiti del veterinario) solo se sei
+          autorizzato a farlo.
         </li>
       </ul>
     </section>
-
     <section>
-      <h2>4. Notifiche e promemoria</h2>
+      <h2>5. Uso corretto</h2>
       <p>
-        Le notifiche locali di Dr. Miao sono uno strumento di supporto e dipendono dalle impostazioni del
-        sistema operativo iOS (permessi concessi, modalità Non disturbare / Full Immersion, stato della batteria
-        o riavvio del dispositivo). Lo sviluppatore non garantisce la consegna puntuale di ogni notifica e
-        l'utente rimane responsabile della corretta somministrazione delle terapie.
+        Sei responsabile dell'esattezza dei dati che inserisci (farmaci, dosaggi, orari, documenti). È vietato usare l'app
+        per scopi illeciti, caricare contenuti di cui non hai i diritti o tentare di accedere a libretti di cui non fai parte.
+        In caso di abusi lo sviluppatore può sospendere o chiudere l'account.
       </p>
     </section>
-
     <section>
-      <h2>5. Disponibilità del servizio e limitazione di responsabilità</h2>
+      <h2>6. Notifiche e promemoria</h2>
       <p>
-        L'applicazione viene fornita "così com'è" (<em>as is</em>), senza garanzie implicite o esplicite di
-        continuità del servizio o assenza di errori. Nei limiti massimi consentiti dalla legge applicabile, lo
-        sviluppatore non risponde di eventuali danni diretti o indiretti derivanti dall'uso o dall'impossibilità
-        di usare l'app, né da perdite di dati dovute a malfunzionamenti del dispositivo, interruzioni di rete
-        o azioni di eliminazione confermate dall'utente.
+        Le notifiche sono un aiuto e dipendono dalle impostazioni di iOS: permessi, modalità Full Immersion, batteria,
+        riavvii. Non possiamo garantire che ogni notifica arrivi in tempo: la corretta somministrazione delle terapie
+        resta tua responsabilità.
       </p>
     </section>
-
     <section>
-      <h2>6. Proprietà intellettuale</h2>
+      <h2>7. Disponibilità e responsabilità</h2>
       <p>
-        Il codice, il design e l'interfaccia di Dr. Miao appartengono allo sviluppatore. I contenuti, le foto
-        e i referti caricati nell'app restano di esclusiva proprietà dell'utente.
+        L'app è fornita gratuitamente e "così com'è". Facciamo il possibile perché funzioni e i dati siano al sicuro, ma non
+        possiamo garantire un servizio sempre disponibile e privo di errori. Ti consigliamo di conservare anche altrove i
+        documenti importanti.
+      </p>
+      <p>
+        Nei limiti consentiti dalla legge, lo sviluppatore non risponde dei danni derivanti dall'uso dell'app o dalla sua
+        indisponibilità, salvo i casi di dolo o colpa grave e salvi i diritti che la legge riconosce in ogni caso ai
+        consumatori.
       </p>
     </section>
-
     <section>
-      <h2>7. Modifiche ai termini e contatti</h2>
+      <h2>8. Proprietà intellettuale</h2>
       <p>
-        I presenti termini possono essere aggiornati periodicamente. Per chiarimenti o segnalazioni puoi
-        contattare lo sviluppatore all'indirizzo
-        <a href="mailto:marco.reg89@gmail.com">marco.reg89@gmail.com</a>.
+        Codice, design e interfaccia di Dr. Miao appartengono allo sviluppatore. Le foto, i dati e i documenti che carichi
+        restano tuoi: ci autorizzi solo a conservarli e a mostrarli alle persone dei tuoi libretti, per far funzionare l'app.
       </p>
     </section>
-
+    <section>
+      <h2>9. Modifiche, legge applicabile e contatti</h2>
+      <p>
+        Questi termini possono essere aggiornati quando l'app cambia; la data dell'ultimo aggiornamento è indicata in cima
+        alla pagina. Si applica la legge italiana. Per i consumatori è competente il giudice del
+        luogo di residenza o domicilio del consumatore.
+      </p>
+      <p>Per domande o segnalazioni: <a href="mailto:marco.reg89@gmail.com">marco.reg89@gmail.com</a>.</p>
+    </section>
     <footer>
       Dr. Miao &bull; <a href="privacy.html">Informativa sulla privacy</a>
     </footer>

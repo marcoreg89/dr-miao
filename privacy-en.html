@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Dr. Miao</title>
+  <style>
+    /* Google Sans ospitato insieme alle pagine (licenza OFL, vedi fonts/OFL.txt): nessuna richiesta ai server di Google */
+    @font-face {
+      font-family: "Google Sans Text";
+      src: url("fonts/GoogleSansText-Regular.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Google Sans Text";
+      src: url("fonts/GoogleSansText-Medium.woff2") format("woff2");
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Google Sans Text";
+      src: url("fonts/GoogleSansText-Bold.woff2") format("woff2");
+      font-weight: 600 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Google Sans";
+      src: url("fonts/GoogleSans-Bold.woff2") format("woff2");
+      font-weight: 600 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --bg: #f5f7f9;
+      --card: #ffffff;
+      --text: #1c1c1e;
+      --muted: #636366;
+      --accent: #032134;
+      --accent-soft: rgba(3, 33, 52, 0.08);
+      --border: rgba(0, 0, 0, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0e11;
+        --card: #161a1f;
+        --text: #f2f2f7;
+        --muted: #aeaeb2;
+        --accent: #6cb4e8;
+        --accent-soft: rgba(108, 180, 232, 0.14);
+        --border: rgba(255, 255, 255, 0.1);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Google Sans Text", "Google Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 24px;
+      padding: 28px 24px;
+      background: var(--card);
+      border-radius: 18px;
+      border: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-family: "Google Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 28px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .updated {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    section {
+      background: var(--card);
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-family: "Google Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 18px;
+      color: var(--accent);
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin-bottom: 12px;
+      font-size: 15px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px 20px;
+      font-size: 15px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+      .lang {
+      float: right;
+      font-size: 13px;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="lang" href="privacy.html" hreflang="it" lang="it">Italiano</a>
+      <span class="badge">Dr. Miao</span>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: December 14, 2026</p>
+    </header>
+    <section>
+      <h2>1. Data controller</h2>
+      <p>
+        This policy explains how the iOS app <strong>Dr. Miao</strong>, a health record book for cats, processes the
+        personal data of the people who use it, in accordance with the EU General Data Protection Regulation 2016/679 (GDPR).
+      </p>
+      <p>
+        The data controller is <strong>Marco Regondi</strong>, the developer of the app. For any question or request about
+        your data, write to <a href="mailto:marco.reg89@gmail.com">marco.reg89@gmail.com</a>.
+      </p>
+    </section>
+    <section>
+      <h2>2. What data we process</h2>
+      <ul>
+        <li>
+          <strong>Account:</strong> the email address, name and identifier of the account you sign in with
+          (Google or Apple, through Firebase Authentication) and, with Google only, the address of your profile photo.
+          With Apple you can choose to hide your email: in that case we receive an anonymous address provided by Apple.
+        </li>
+        <li>
+          <strong>Record books and people:</strong> the name of the record book, its members and the role of each
+          (owner, family member, cat sitter), caregiver profiles (name, color and, when linked to an account, email and photo)
+          and invite codes. You can also add caregivers without an account by entering just their name.
+        </li>
+        <li>
+          <strong>Cat health data:</strong> profile (name, date of birth, sex, breed, coat, neutering, microchip, photo,
+          allergies and notes), weights, treatments, doses given (with time, name of the person who recorded them and any notes),
+          vet visits (with diagnosis, notes and costs), appointments, vaccines, antiparasitic treatments and vet contact details.
+        </li>
+        <li>
+          <strong>Documents:</strong> reports and other PDF files you choose to upload, including scans made with the camera.
+        </li>
+      </ul>
+      <p>
+        Cat data is not health data about people. Please do not enter information about your own health or other
+        people's health in the notes.
+      </p>
+    </section>
+    <section>
+      <h2>3. Why we process it and on what legal basis</h2>
+      <p>
+        We use the data only to make the app work: sign-in, storing the record book, sharing it with the people you invite,
+        syncing between devices and reminders. The legal basis is the performance of the service you request by using the app
+        (Article 6(1)(b) GDPR).
+      </p>
+      <ul>
+        <li>No advertising and no profiling.</li>
+        <li>No selling or sharing of data with third parties.</li>
+        <li>No analytics or tracking tools.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>4. Who can see your data</h2>
+      <p>
+        A record book is visible only to the people who belong to it. The only way to join one is an invite code, valid for
+        7 days, created by an owner or a family member. What each person can do depends on their role:
+      </p>
+      <ul>
+        <li><strong>Owner:</strong> everything, including managing people, roles and cats.</li>
+        <li><strong>Family member:</strong> manages treatments, visits, appointments, weights and documents.</li>
+        <li>
+          <strong>Cat sitter:</strong> sees the cats' data except reports and documents, records doses and weights, and marks
+          reminders as done.
+        </li>
+      </ul>
+      <p>
+        Other members can see your name, email, photo (if any) and role, as well as who recorded each dose or weight.
+      </p>
+    </section>
+    <section>
+      <h2>5. Service providers and transfers</h2>
+      <p>Dr. Miao relies on these providers to work:</p>
+      <ul>
+        <li>
+          <strong>Google Firebase</strong> (Google Ireland Ltd. and Google LLC): sign-in (Firebase Authentication),
+          database (Cloud Firestore) and storage of PDF files (Cloud Storage).
+        </li>
+        <li><strong>Google</strong> or <strong>Apple</strong>, for signing in with the respective account.</li>
+        <li>
+          <strong>Apple Maps</strong>, to which the app sends the vet's address to show the map.
+          The app does not send your location.
+        </li>
+      </ul>
+      <p>
+        Some of these providers may process data outside the European Union, for example in the United States. In those cases
+        the transfer relies on the safeguards provided by the GDPR: the standard contractual clauses approved by the European
+        Commission and, where applicable, the EU-U.S. Data Privacy Framework. Data travels over encrypted connections, and access
+        is restricted by rules that let each person see only the record books they belong to.
+      </p>
+    </section>
+    <section>
+      <h2>6. Data on your device and notifications</h2>
+      <p>
+        The app keeps a copy of the data and documents on your iPhone for quick and offline use, protected by iOS encryption.
+        Notifications for treatments and appointments are scheduled on the device only and do not go through external servers.
+        App preferences, such as the theme, stay on the device.
+      </p>
+    </section>
+    <section>
+      <h2>7. How long we keep it</h2>
+      <p>
+        We keep the data for as long as your account exists. You can change or delete individual items at any time in the app,
+        within the limits of your role.
+      </p>
+      <p>
+        With <strong>Settings &rsaquo; Account &rsaquo; Delete account</strong> you permanently delete your account, your
+        profile and the invite codes you created. Your record books are handled as follows:
+      </p>
+      <ul>
+        <li>
+          if you are the only owner, the record book is deleted with all its data and documents, also for the other people
+          who belong to it;
+        </li>
+        <li>
+          otherwise you leave the record book: the cats' data stays with the other people, and only your name remains in the
+          history, without email or photo.
+        </li>
+      </ul>
+      <p>
+        Providers may keep backup copies for a short time, which are then overwritten according to their procedures.
+      </p>
+    </section>
+    <section>
+      <h2>8. Your rights</h2>
+      <p>
+        At any time you can ask to access, correct or delete your data, restrict or object to its processing, or receive it in a
+        readable format (portability). You can do many of these things directly in the app; for the rest, write to <a href="mailto:marco.reg89@gmail.com">marco.reg89@gmail.com</a>.
+        We will reply within one month.
+      </p>
+      <p>
+        If you believe your data is not processed lawfully, you can lodge a complaint with the Italian data protection authority
+        (<a href="https://www.garanteprivacy.it">Garante per la protezione dei dati personali</a>) or with the authority of the
+        EU country where you live.
+      </p>
+    </section>
+    <section>
+      <h2>9. Minimum age</h2>
+      <p>
+        Dr. Miao is intended for people aged 14 or over. People under 14 may use it only with the consent of a parent or guardian.
+      </p>
+    </section>
+    <section>
+      <h2>10. Changes</h2>
+      <p>
+        This policy may be updated when the app changes. The date of the last update is always shown at the top of the page.
+        If the English and Italian versions differ, the Italian version prevails.
+      </p>
+    </section>
+    <footer>
+      Dr. Miao &bull; <a href="terms-en.html">Terms of Service</a>
+    </footer>
+  </main>
+</body>
+</html>
