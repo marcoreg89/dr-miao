@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Informativa sulla Privacy — Dr. Miao</title>
+  <style>
+    /* Google Sans ospitato insieme alle pagine (licenza OFL, vedi fonts/OFL.txt): nessuna richiesta ai server di Google */
+    @font-face {
+      font-family: "Google Sans Text";
+      src: url("fonts/GoogleSansText-Regular.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Google Sans Text";
+      src: url("fonts/GoogleSansText-Medium.woff2") format("woff2");
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Google Sans Text";
+      src: url("fonts/GoogleSansText-Bold.woff2") format("woff2");
+      font-weight: 600 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Google Sans";
+      src: url("fonts/GoogleSans-Bold.woff2") format("woff2");
+      font-weight: 600 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --bg: #f5f7f9;
+      --card: #ffffff;
+      --text: #1c1c1e;
+      --muted: #636366;
+      --accent: #032134;
+      --accent-soft: rgba(3, 33, 52, 0.08);
+      --border: rgba(0, 0, 0, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0e11;
+        --card: #161a1f;
+        --text: #f2f2f7;
+        --muted: #aeaeb2;
+        --accent: #6cb4e8;
+        --accent-soft: rgba(108, 180, 232, 0.14);
+        --border: rgba(255, 255, 255, 0.1);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Google Sans Text", "Google Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 24px;
+      padding: 28px 24px;
+      background: var(--card);
+      border-radius: 18px;
+      border: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-family: "Google Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 28px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .updated {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    section {
+      background: var(--card);
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-family: "Google Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 18px;
+      color: var(--accent);
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin-bottom: 12px;
+      font-size: 15px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px 20px;
+      font-size: 15px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+      .lang {
+      float: right;
+      font-size: 13px;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="lang" href="privacy-en.html" hreflang="en" lang="en">English</a>
+      <span class="badge">Dr. Miao</span>
+      <h1>Informativa sulla Privacy</h1>
+      <p class="updated">Ultimo aggiornamento: 14 dicembre 2026</p>
+    </header>
+    <section>
+      <h2>1. Titolare del trattamento</h2>
+      <p>
+        La presente informativa descrive come l'app iOS <strong>Dr. Miao</strong>, libretto sanitario
+        per gatti, tratta i dati personali di chi la usa, ai sensi del Regolamento UE 2016/679 (GDPR).
+      </p>
+      <p>
+        Titolare del trattamento è <strong>Marco Regondi</strong>, sviluppatore dell'app. Per qualsiasi
+        domanda o richiesta sui tuoi dati puoi scrivere a <a href="mailto:marco.reg89@gmail.com">marco.reg89@gmail.com</a>.
+      </p>
+    </section>
+    <section>
+      <h2>2. Quali dati trattiamo</h2>
+      <ul>
+        <li>
+          <strong>Account:</strong> indirizzo email, nome e identificativo dell'account con cui accedi
+          (Google o Apple, tramite Firebase Authentication) e, solo con Google, l'indirizzo della foto del profilo.
+          Con Apple puoi scegliere di nascondere la tua email: in quel caso riceviamo un indirizzo anonimo fornito da Apple.
+        </li>
+        <li>
+          <strong>Libretti e persone:</strong> nome del libretto, membri e ruolo di ciascuno (proprietario,
+          familiare, cat-sitter), profili dei gestori (nome, colore e, se collegati a un account, email e foto)
+          e codici invito. Puoi anche aggiungere gestori senza account indicandone solo il nome.
+        </li>
+        <li>
+          <strong>Dati sanitari dei gatti:</strong> scheda anagrafica (nome, data di nascita, sesso, razza,
+          mantello, sterilizzazione, microchip, foto, allergie e note), pesi, terapie, somministrazioni (con
+          orario, nome di chi le ha registrate ed eventuali note), visite (con diagnosi, note e costi),
+          appuntamenti, vaccini, antiparassitari e recapiti del veterinario.
+        </li>
+        <li>
+          <strong>Documenti:</strong> referti e altri file PDF che scegli di caricare, comprese le scansioni
+          fatte con la fotocamera.
+        </li>
+      </ul>
+      <p>
+        I dati dei gatti non sono dati sanitari di persone. Ti chiediamo di non inserire nelle note
+        informazioni sulla salute tua o di altre persone.
+      </p>
+    </section>
+    <section>
+      <h2>3. Perché li trattiamo e su quale base</h2>
+      <p>
+        Usiamo i dati solo per far funzionare l'app: accesso, archiviazione del libretto, condivisione con
+        le persone che inviti, sincronizzazione tra dispositivi e promemoria. La base giuridica è l'esecuzione
+        del servizio che richiedi usando l'app (art. 6, par. 1, lett. b del GDPR).
+      </p>
+      <ul>
+        <li>Nessuna pubblicità e nessuna profilazione.</li>
+        <li>Nessuna vendita o cessione dei dati a terzi.</li>
+        <li>Nessuno strumento di analisi o di tracciamento.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>4. Chi vede i tuoi dati</h2>
+      <p>
+        Un libretto è visibile solo alle persone che ne fanno parte. Si entra in un libretto solo con un codice
+        invito, valido 7 giorni, creato da un proprietario o da un familiare. Cosa può fare ciascuno dipende dal ruolo:
+      </p>
+      <ul>
+        <li><strong>Proprietario:</strong> tutto, compresa la gestione di persone, ruoli e gatti.</li>
+        <li><strong>Familiare:</strong> gestisce terapie, visite, appuntamenti, pesi e documenti.</li>
+        <li>
+          <strong>Cat-sitter:</strong> vede i dati dei gatti tranne referti e documenti, registra somministrazioni
+          e pesi e segna i promemoria come completati.
+        </li>
+      </ul>
+      <p>
+        Gli altri membri vedono il tuo nome, la tua email, la tua foto (se presente) e il tuo ruolo, oltre a chi
+        ha registrato ogni somministrazione o pesata.
+      </p>
+    </section>
+    <section>
+      <h2>5. Fornitori di servizi e trasferimenti</h2>
+      <p>Per funzionare, Dr. Miao si appoggia a questi fornitori:</p>
+      <ul>
+        <li>
+          <strong>Google Firebase</strong> (Google Ireland Ltd. e Google LLC): accesso
+          (Firebase Authentication), database (Cloud Firestore) e archivio dei PDF (Cloud Storage).
+        </li>
+        <li><strong>Google</strong> o <strong>Apple</strong>, per l'accesso con il rispettivo account.</li>
+        <li>
+          <strong>Apple Mappe</strong>, a cui l'app invia l'indirizzo del veterinario per mostrare la cartina.
+          L'app non invia la tua posizione.
+        </li>
+      </ul>
+      <p>
+        Alcuni di questi fornitori possono trattare i dati anche fuori dall'Unione europea, per esempio negli
+        Stati Uniti. In questi casi il trasferimento avviene con le garanzie previste dal GDPR: le clausole
+        contrattuali standard approvate dalla Commissione europea e, dove applicabile, l'EU-U.S. Data Privacy Framework.
+        I dati viaggiano su connessioni cifrate e l'accesso è limitato da regole che consentono a ciascuno di vedere solo
+        i libretti di cui fa parte.
+      </p>
+    </section>
+    <section>
+      <h2>6. Dati sul dispositivo e notifiche</h2>
+      <p>
+        Sul tuo iPhone l'app conserva una copia dei dati e dei documenti per l'uso veloce e senza connessione,
+        protetta dalla cifratura di iOS. Le notifiche di terapie e appuntamenti vengono
+        programmate solo sul dispositivo e non passano da server esterni. Le preferenze dell'app, come il tema,
+        restano sul dispositivo.
+      </p>
+    </section>
+    <section id="assistenza">
+      <h2>7. Richieste di assistenza</h2>
+      <p>
+        Se ci contatti con il modulo di supporto (raggiungibile anche da <strong>Impostazioni</strong> nell'app) o via email,
+        trattiamo l'indirizzo email, il nome se lo indichi, il testo della richiesta e alcune informazioni tecniche: versione
+        dell'app, versione di iOS e modello di iPhone. Le informazioni tecniche vengono compilate dall'app solo se apri il modulo
+        da lì, e puoi modificarle o cancellarle prima dell'invio.
+      </p>
+      <p>
+        Usiamo questi dati solo per risponderti e per correggere l'app; la base giuridica è dare seguito alla tua richiesta
+        (art. 6, par. 1, lett. b del GDPR). Il modulo è gestito con <strong>Google Moduli</strong> (Google Ireland Ltd. e
+        Google LLC), con le garanzie per i trasferimenti descritte sopra. Le risposte al modulo vengono eliminate dopo
+        12 mesi; le email seguono lo stesso criterio. Ti chiediamo di non inviare referti o dati sanitari: per risolvere un
+        problema non servono.
+      </p>
+    </section>
+    <section>
+      <h2>8. Per quanto tempo li conserviamo</h2>
+      <p>
+        Conserviamo i dati finché il tuo account esiste. Puoi modificare o eliminare singoli dati in qualsiasi momento
+        dall'app, nei limiti del tuo ruolo.
+      </p>
+      <p>
+        Con <strong>Impostazioni &rsaquo; Account &rsaquo; Elimina account</strong> elimini definitivamente il tuo account,
+        il tuo profilo e i codici invito che hai creato. Per i tuoi libretti succede questo:
+      </p>
+      <ul>
+        <li>
+          se sei l'unico proprietario, il libretto viene eliminato con tutti i dati e i documenti, anche per le altre
+          persone che ne fanno parte;
+        </li>
+        <li>
+          altrimenti esci dal libretto: i dati dei gatti restano alle altre persone e nello storico resta solo il tuo
+          nome, senza email né foto.
+        </li>
+      </ul>
+      <p>
+        I fornitori possono conservare per un breve periodo copie di sicurezza, che vengono poi sovrascritte secondo
+        le loro procedure.
+      </p>
+    </section>
+    <section>
+      <h2>9. I tuoi diritti</h2>
+      <p>
+        Puoi chiedere in qualsiasi momento di accedere ai tuoi dati, correggerli, cancellarli, limitarne il trattamento,
+        opporti o riceverli in un formato leggibile (portabilità). Molte di queste operazioni puoi farle direttamente
+        nell'app; per le altre scrivi a <a href="mailto:marco.reg89@gmail.com">marco.reg89@gmail.com</a>. Risponderemo entro un mese.
+      </p>
+      <p>
+        Se ritieni che i tuoi dati siano trattati in modo non conforme, puoi presentare reclamo al
+        <a href="https://www.garanteprivacy.it">Garante per la protezione dei dati personali</a>.
+      </p>
+    </section>
+    <section>
+      <h2>10. Età minima</h2>
+      <p>
+        Dr. Miao è pensata per persone che abbiano almeno 14 anni. Chi ha meno di 14 anni può usarla solo con il
+        consenso di un genitore o di chi ne fa le veci.
+      </p>
+    </section>
+    <section>
+      <h2>11. Modifiche</h2>
+      <p>
+        Questa informativa può essere aggiornata quando l'app cambia. La data dell'ultimo aggiornamento è sempre
+        indicata in cima alla pagina.
+      </p>
+    </section>
+    <footer>
+      Dr. Miao &bull; <a href="terms.html">Termini di servizio</a>
+    </footer>
+  </main>
+</body>
+</html>
